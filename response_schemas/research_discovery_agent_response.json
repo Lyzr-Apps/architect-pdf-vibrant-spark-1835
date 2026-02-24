@@ -1,0 +1,46 @@
+{
+  "agent_name": "Research Discovery Agent",
+  "agent_id": "699d9f198ad1298add4e5449",
+  "description": "Searches ArXiv for academic papers based on user queries, retrieves paper metadata (title, authors, abstract, date, categories), and presents structured results for browsing and saving",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "papers": [
+      {
+        "title": "string",
+        "authors": [
+          "string"
+        ],
+        "abstract": "string",
+        "published_date": "string",
+        "categories": [
+          "string"
+        ],
+        "arxiv_id": "string",
+        "pdf_link": "string"
+      }
+    ],
+    "total_results": "number",
+    "query_summary": "string"
+  },
+  "example_response": {
+    "papers": [
+      {
+        "title": "sample string",
+        "authors": [
+          "sample string"
+        ],
+        "abstract": "sample string",
+        "published_date": "sample string",
+        "categories": [
+          "sample string"
+        ],
+        "arxiv_id": "sample string",
+        "pdf_link": "sample string"
+      }
+    ],
+    "total_results": 0,
+    "query_summary": "sample string"
+  }
+}

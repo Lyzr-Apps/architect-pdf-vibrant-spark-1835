@@ -1,0 +1,48 @@
+{
+  "agent_name": "Literature Review Agent",
+  "agent_id": "699d9efb8ad1298add4e5444",
+  "description": "Generates structured literature reviews on a given research topic \u2014 synthesizes key themes, identifies gaps, and produces a formatted academic document with proper citations",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "title": "string",
+    "structure_type": "string",
+    "introduction": "string",
+    "sections": [
+      {
+        "heading": "string",
+        "content": "string"
+      }
+    ],
+    "research_gaps": "string",
+    "conclusion": "string",
+    "references": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "title": "sample string",
+    "structure_type": "sample string",
+    "introduction": "sample string",
+    "sections": [
+      {
+        "heading": "sample string",
+        "content": "sample string"
+      }
+    ],
+    "research_gaps": "sample string",
+    "conclusion": "sample string",
+    "references": [
+      "sample string"
+    ]
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

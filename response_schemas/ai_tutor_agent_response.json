@@ -1,0 +1,44 @@
+{
+  "agent_name": "AI Tutor Agent",
+  "agent_id": "699d9efb4d9b8b973a73e2b2",
+  "description": "Acts as an interactive academic tutor \u2014 explains concepts, answers questions, provides examples and analogies at the user's selected complexity level, with citation-backed responses",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "explanation": {
+      "definition": "string",
+      "detailed_explanation": "string",
+      "example": "string",
+      "analogy": "string",
+      "key_takeaways": [
+        "string"
+      ]
+    },
+    "citations": [
+      "string"
+    ],
+    "follow_up_questions": [
+      "string"
+    ],
+    "complexity_level": "string"
+  },
+  "example_response": {
+    "explanation": {
+      "definition": "sample string",
+      "detailed_explanation": "sample string",
+      "example": "sample string",
+      "analogy": "sample string",
+      "key_takeaways": [
+        "sample string"
+      ]
+    },
+    "citations": [
+      "sample string"
+    ],
+    "follow_up_questions": [
+      "sample string"
+    ],
+    "complexity_level": "sample string"
+  }
+}

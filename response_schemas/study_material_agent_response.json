@@ -1,0 +1,140 @@
+{
+  "agent_name": "Study Material Agent",
+  "agent_id": "699d9efc811b7d800ed5f025",
+  "description": "Creates academic study materials (quizzes, flashcards, summaries, study guides) from a specified topic, tailoring content to the user's academic level and preferences",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "topic": "string",
+    "material_type": "string",
+    "academic_level": "string",
+    "content": {
+      "quiz": {
+        "questions": [
+          {
+            "question_number": "number",
+            "question_text": "string",
+            "question_type": "string",
+            "options": [
+              "string"
+            ],
+            "correct_answer": "string",
+            "explanation": "string"
+          }
+        ]
+      },
+      "flashcards": {
+        "cards": [
+          {
+            "front": "string",
+            "back": "string"
+          }
+        ]
+      },
+      "summary": {
+        "overview": "string",
+        "key_concepts": [
+          {
+            "concept": "string",
+            "explanation": "string"
+          }
+        ],
+        "key_points": [
+          "string"
+        ],
+        "conclusion": "string"
+      },
+      "study_guide": {
+        "learning_objectives": [
+          "string"
+        ],
+        "sections": [
+          {
+            "title": "string",
+            "content": "string",
+            "practice_problems": [
+              "string"
+            ]
+          }
+        ],
+        "review_questions": [
+          "string"
+        ],
+        "study_tips": [
+          "string"
+        ]
+      }
+    }
+  },
+  "example_response": {
+    "topic": "sample string",
+    "material_type": "sample string",
+    "academic_level": "sample string",
+    "content": {
+      "quiz": {
+        "questions": [
+          {
+            "question_number": 0,
+            "question_text": "sample string",
+            "question_type": "sample string",
+            "options": [
+              "sample string"
+            ],
+            "correct_answer": "sample string",
+            "explanation": "sample string"
+          }
+        ]
+      },
+      "flashcards": {
+        "cards": [
+          {
+            "front": "sample string",
+            "back": "sample string"
+          }
+        ]
+      },
+      "summary": {
+        "overview": "sample string",
+        "key_concepts": [
+          {
+            "concept": "sample string",
+            "explanation": "sample string"
+          }
+        ],
+        "key_points": [
+          "sample string"
+        ],
+        "conclusion": "sample string"
+      },
+      "study_guide": {
+        "learning_objectives": [
+          "sample string"
+        ],
+        "sections": [
+          {
+            "title": "sample string",
+            "content": "sample string",
+            "practice_problems": [
+              "sample string"
+            ]
+          }
+        ],
+        "review_questions": [
+          "sample string"
+        ],
+        "study_tips": [
+          "sample string"
+        ]
+      }
+    }
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}
